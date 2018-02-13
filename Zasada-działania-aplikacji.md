@@ -4,7 +4,8 @@ Aplikacja pozwala za pomocą komend głosowych na włączenie muzyki, zdjęć i 
 
 Rozpoczęcie pracy z aplikacja:
 
-Po komendzie 'Android' dostajemy odpowiedź zwrotną w postaci 'Słucham'.
+Aplikację uruchamia się po wciśnięciu przycisku. Po komendzie 'Android' dostajemy odpowiedź zwrotną w postaci 'Słucham'.
+Jeżeli zbyt długo będzie trwała cisza, aplikacja się wyłącza i trzeba ją uruchomić za pomocą przycisku na nowo.
 
 Muzyka:
 
