@@ -14,7 +14,9 @@ V. Informacje organizacyjne
 I. Etapy projektu
 
 Opracowanie programu realizującego polecenia wydawane za pomocą tekstu,
+
 Integracja Android Google Speech z opracowanym programem,
+
 Testowanie w środowisku docelowym (na bieżąco).
 
 
@@ -26,20 +28,29 @@ Prezentacja/Opis działania.
 
 III. SWOT:
 Strengths:
+
 •	znajomość wielu języków programowania(Assembly,C,C++,C#,Java)
+
 •	znajomość platformy, na którą przygotowujemy projekt(Android)
+
 •	znajomość oraz umiejętność obsługi niezbędnych programów do wykonania zadania
 
 Weaknesses:
+
 •	pierwsza styczność z Sarmatą
+
 •	tworzenie aplikacji typu RunInBackground
 
 Opportunities:
+
 •	możliwość rozwoju aplikacji w sensie kontentu
+
 •	możliwość rozwoju aplikacji na inne platformy
 
 Threats:
+
 •	brak czasu
+
 •	problemy implementacyjne
  
 IV. Technika pracy w zespole:
