@@ -1,10 +1,9 @@
 Spis treści:
 I. Etapy projektu
-II. Wykres Gantta
-III. Deliverables
-IV. SWOT
-V. Technika pracy w zespole
-VI. Informacje organizacyjne
+II. Deliverables
+III. SWOT
+IV. Technika pracy w zespole
+V. Informacje organizacyjne
 
 
 I. Etapy projektu
@@ -13,16 +12,14 @@ Opracowanie programu realizującego polecenia wydawane za pomocą tekstu,
 Integracja Android Google Speech z opracowanym programem,
 Testowanie w środowisku docelowym (na bieżąco).
 
-II. Wykres Gantta:
 
-
-III. Deliverables:
+II. Deliverables:
 
 Dokumentacja.
 W pełni sprawna aplikacja (wersja 2.0), gdzie sterowanie będzie odbywać się jedynie przy pomocy mowy.
 Prezentacja/Opis działania.
 
-IV. SWOT:
+III. SWOT:
 Strengths:
 •	znajomość wielu języków programowania(Assembly,C,C++,C#,Java)
 •	znajomość platformy, na którą przygotowujemy projekt(Android)
@@ -40,12 +37,12 @@ Threats:
 •	brak czasu
 •	problemy implementacyjne
  
-V. Technika pracy w zespole:
+IV. Technika pracy w zespole:
 Przyjęliśmy wzór techniki demokratycznej. Opiera się ona na założeniu, że w każdej kwestii głos każdego z uczestników projektu się liczy. Pozwoli to na prowadzenie projektu w sposób zorganizowany, ponieważ każdy kolejny etap będzie przedyskutowany, co pozwoli na znalezienie zawsze najlepszego rozwiązania.
 
 Problemem są sytuację, gdy przynajmniej jedna osoba upiera się przy swoim zdaniu, ale ustaliliśmy, że wtedy zagramy w marynarza.
 
-VI. Informacje organizacyjne:
+V. Informacje organizacyjne:
 Link do strony projektu: https://github.com/DL-Projekt
 
 Data: 1.12.2017
