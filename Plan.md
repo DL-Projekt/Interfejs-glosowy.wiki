@@ -1,8 +1,13 @@
 Spis treści:
+
 I. Etapy projektu
+
 II. Deliverables
+
 III. SWOT
+
 IV. Technika pracy w zespole
+
 V. Informacje organizacyjne
 
 
