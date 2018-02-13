@@ -1,0 +1,1 @@
+![](https://github.com/DL-Projekt/Interfejs-glosowy/blob/Androido-V1.9/Others/wykres_gantta.jpg)
